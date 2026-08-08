@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "zephex": {
+      "type": "http",
+      "url": "https://zephex.dev/mcp",
+      "headers": {
+        "Authorization": "Bearer ${ZEPHEX_API_KEY}"
+      }
+    }
+  }
+}

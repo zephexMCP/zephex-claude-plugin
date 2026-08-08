@@ -1,0 +1,7 @@
+{
+  "name": "zephex",
+  "description": "Zephex hosted MCP for real codebases — project context, find_code, architecture, package/supply-chain checks, Test Pulse. Complements Context7 (library docs) and GitHub MCP (PRs). Endpoint https://zephex.dev/mcp; free tier available. Also CLI + web terminal on the same API key.",
+  "author": {
+    "name": "Zephex"
+  }
+}
