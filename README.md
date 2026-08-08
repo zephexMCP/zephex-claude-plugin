@@ -45,6 +45,7 @@ export ZEPHEX_API_KEY="mcp_…"
 | Web terminal | https://github.com/zephexMCP/zephex-web-terminal |
 | Agent skill | https://github.com/zephexMCP/agent-skills |
 | Product overview | https://github.com/zephexMCP/zephex-MCPs |
+| Tools catalog | https://github.com/zephexMCP/zephex-tools |
 | llms.txt | https://zephex.dev/llms.txt |
 
 ## Install (Claude Code marketplace)
